@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nghe & Tra cứu - txt-nghe-doc</title>
+  <title>Tìm kiếm & Nghe đọc - txt-nghe-doc</title>
   <style>
     :root {
       --bg: #0d1117;
@@ -37,7 +37,7 @@
       align-items: flex-start;
       flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
       border-bottom: 1px solid var(--border);
       padding-bottom: 14px;
     }
@@ -51,14 +51,13 @@
       color: var(--muted);
       font-size: 0.88rem;
     }
-    .edge-banner {
+    .edge-actions {
       display: flex;
-      align-items: center;
       gap: 8px;
       flex-wrap: wrap;
     }
     .btn {
-      padding: 8px 14px;
+      padding: 8px 13px;
       border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--card);
@@ -69,16 +68,8 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      transition: 0.15s;
     }
     .btn:hover { border-color: var(--accent); color: var(--accent); }
-    .btn-primary {
-      background: var(--green);
-      border-color: rgba(240, 246, 252, 0.1);
-      color: #fff;
-      font-weight: 600;
-    }
-    .btn-primary:hover { background: var(--green-hover); color: #fff; }
     .btn-edge {
       background: #0078d4;
       border-color: #0078d4;
@@ -86,8 +77,15 @@
       font-weight: 600;
     }
     .btn-edge:hover { background: #106ebe; color: #fff; }
+    .btn-primary {
+      background: var(--green);
+      border-color: rgba(240, 246, 252, 0.1);
+      color: #fff;
+      font-weight: 600;
+    }
+    .btn-primary:hover { background: var(--green-hover); color: #fff; }
 
-    .voice-guide-box {
+    .guide-box {
       display: none;
       background: rgba(0, 120, 212, 0.12);
       border: 1px solid #0078d4;
@@ -96,8 +94,7 @@
       margin-bottom: 14px;
       font-size: 0.88rem;
     }
-    .voice-guide-box.show { display: block; }
-    .voice-guide-box strong { color: #79c0ff; }
+    .guide-box.show { display: block; }
 
     .search-box {
       position: sticky;
@@ -149,7 +146,7 @@
       border: 1px solid var(--border);
       padding: 10px 14px;
       border-radius: 10px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
     select {
       background: var(--bg);
@@ -169,58 +166,58 @@
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
     .file-badge {
       background: var(--card);
       border: 1px solid var(--border);
       color: var(--text);
-      padding: 5px 11px;
+      padding: 4px 10px;
       border-radius: 20px;
       font-size: 0.82rem;
       cursor: pointer;
-      transition: 0.15s;
     }
     .file-badge:hover, .file-badge.active {
       border-color: var(--accent);
       color: var(--accent);
-      background: rgba(88, 166, 255, 0.1);
     }
     .result-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 16px;
-      margin-bottom: 16px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
     }
     .result-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      margin-bottom: 12px;
-      padding-bottom: 10px;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
       border-bottom: 1px solid var(--border);
       gap: 8px;
     }
     .result-title {
       font-weight: 600;
-      font-size: 1.05rem;
       color: var(--accent);
       text-decoration: none;
       word-break: break-word;
     }
     .result-title:hover { text-decoration: underline; }
+    .match-count {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
     .snippet {
-      font-size: 0.98rem;
-      padding: 7px 10px;
+      font-size: 0.96rem;
+      padding: 6px 8px;
       border-radius: 6px;
       border-bottom: 1px dashed #262c34;
       white-space: pre-wrap;
       word-break: break-word;
       cursor: pointer;
     }
-    .snippet:hover { background: rgba(255, 255, 255, 0.03); }
     .snippet.reading {
       background: var(--reading-bg);
       border-left: 3px solid var(--accent);
@@ -228,7 +225,7 @@
     .snippet:last-child { border-bottom: none; }
     .line-num {
       color: var(--muted);
-      font-size: 0.78rem;
+      font-size: 0.8rem;
       margin-right: 8px;
       user-select: none;
     }
@@ -245,44 +242,42 @@
   <div class="container">
     <header>
       <div>
-        <h1>Nghe & Tra cứu: txt-nghe-doc</h1>
-        <p>Chọn tệp để đọc bằng giọng nói hoặc gõ từ khóa để tìm nhanh.</p>
+        <h1>Tra cứu & Nghe đọc: txt-nghe-doc</h1>
+        <p>Kho của <strong>namnguyen7133-png</strong> — Tìm ký tự/từ khóa nhanh và đọc bằng Edge.</p>
       </div>
-      <div class="edge-banner" id="edgeBanner">
-        <button class="btn btn-edge" id="voiceAloudBtn" type="button">🔊 Voice Aloud (Edge)</button>
+      <div class="edge-actions">
+        <button class="btn btn-edge" id="openEdgePcBtn" type="button">💻 Mở Edge (Máy tính)</button>
+        <button class="btn btn-edge" id="openEdgeMobileBtn" type="button">📱 Voice Aloud Edge (Điện thoại)</button>
       </div>
     </header>
 
-    <div class="voice-guide-box" id="voiceGuideBox">
-      <strong>Cách bật Voice Aloud trên điện thoại bằng Microsoft Edge:</strong>
-      <br />1. Trang đã thử mở bằng <strong>Microsoft Edge</strong> (nếu chưa tự mở, hãy dán link vừa sao chép vào app Edge).
-      <br />2. Trong Edge trên điện thoại, bấm biểu tượng <strong>Menu (☰ / ... ở thanh dưới)</strong> → chọn <strong>Đọc to (Read aloud)</strong>.
-      <br />3. Hoặc bấm <strong>▶ Đọc nội dung đang mở</strong> ngay bên dưới để nghe trực tiếp trên trang.
+    <div class="guide-box" id="guideBox">
+      <strong>Hướng dẫn bật Đọc to (Voice Aloud) trên Edge:</strong><br/>
+      • <strong>Máy tính:</strong> Nhấn <code>Ctrl + Shift + U</code> hoặc bấm biểu tượng chữ <b>A</b> có sóng âm ở thanh địa chỉ.<br/>
+      • <strong>Điện thoại:</strong> Link đã được sao chép & thử mở bằng Microsoft Edge; bấm <b>Menu (☰ / ...)</b> ở thanh dưới → chọn <b>Đọc to (Read aloud)</b>.
     </div>
 
     <div class="tts-bar">
-      <button class="btn btn-primary" id="playAllBtn">▶ Đọc nội dung đang mở</button>
-      <button class="btn" id="pauseBtn">⏸ Tạm dừng / Tiếp tục</button>
-      <button class="btn" id="stopBtn">⏹ Dừng</button>
-      <select id="voiceSelect" title="Chọn giọng đọc"></select>
-      <select id="rateSelect" title="Tốc độ đọc">
-        <option value="0.85">Tốc độ: 0.85x (Chậm)</option>
-        <option value="1" selected>Tốc độ: 1.0x (Chuẩn)</option>
-        <option value="1.15">Tốc độ: 1.15x (Hơi nhanh)</option>
-        <option value="1.3">Tốc độ: 1.3x (Nhanh)</option>
-        <option value="1.5">Tốc độ: 1.5x (Rất nhanh)</option>
+      <button class="btn btn-primary" id="playBtn" type="button">▶ Đọc nội dung</button>
+      <button class="btn" id="pauseBtn" type="button">⏸ Tạm dừng</button>
+      <button class="btn" id="stopBtn" type="button">⏹ Dừng</button>
+      <select id="voiceSelect"></select>
+      <select id="rateSelect">
+        <option value="0.85">0.85x</option>
+        <option value="1" selected>1.0x</option>
+        <option value="1.15">1.15x</option>
+        <option value="1.3">1.3x</option>
       </select>
     </div>
 
     <div class="search-box">
       <div class="input-row">
-        <input type="text" id="searchInput" placeholder="Nhập từ khóa cần tìm (ví dụ: cấu, xin tiền, 6 tuổi...)" autocomplete="off" />
-        <button class="btn" id="clearBtn">Xóa</button>
+        <input type="text" id="searchInput" placeholder="Nhập từ khóa hoặc ký tự cần tìm..." autocomplete="off" />
+        <button class="btn" id="clearBtn" type="button">Xóa</button>
       </div>
       <div class="options">
-        <label><input type="checkbox" id="ignoreAccents" checked /> Không phân biệt dấu</label>
-        <label><input type="checkbox" id="caseSensitive" /> Phân biệt HOA/thường</label>
-        <label><input type="checkbox" id="cleanReadMode" checked /> Ẩn ký tự #, *, số dòng (để Edge đọc mượt)</label>
+        <label><input type="checkbox" id="ignoreAccents" checked /> Tìm không phân biệt dấu tiếng Việt</label>
+        <label><input type="checkbox" id="caseSensitive" /> Phân biệt chữ HOA / thường</label>
       </div>
     </div>
 
@@ -300,40 +295,33 @@
     const searchInput = document.getElementById("searchInput");
     const ignoreAccentsEl = document.getElementById("ignoreAccents");
     const caseSensitiveEl = document.getElementById("caseSensitive");
-    const cleanReadModeEl = document.getElementById("cleanReadMode");
     const statusEl = document.getElementById("status");
     const fileListEl = document.getElementById("fileList");
     const resultsEl = document.getElementById("results");
     const clearBtn = document.getElementById("clearBtn");
-    const voiceAloudBtn = document.getElementById("voiceAloudBtn");
-    const voiceGuideBox = document.getElementById("voiceGuideBox");
+    const guideBox = document.getElementById("guideBox");
 
-    const playAllBtn = document.getElementById("playAllBtn");
+    const openEdgePcBtn = document.getElementById("openEdgePcBtn");
+    const openEdgeMobileBtn = document.getElementById("openEdgeMobileBtn");
+    const playBtn = document.getElementById("playBtn");
     const pauseBtn = document.getElementById("pauseBtn");
     const stopBtn = document.getElementById("stopBtn");
     const voiceSelect = document.getElementById("voiceSelect");
     const rateSelect = document.getElementById("rateSelect");
 
-    const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-    const isEdge = /Edg\//.test(navigator.userAgent);
+    openEdgePcBtn.onclick = () => {
+      guideBox.classList.add("show");
+      window.location.href = "microsoft-edge:" + window.location.href;
+    };
 
-    voiceAloudBtn.onclick = async () => {
-      const currentUrl = window.location.href;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        try { await navigator.clipboard.writeText(currentUrl); } catch (_) {}
-      }
-
-      if (isMobile) {
-        voiceGuideBox.classList.add("show");
-        if (/Android/i.test(navigator.userAgent)) {
-          window.location.href = "intent://" + currentUrl.replace(/^https?:\/\//, "") + "#Intent;scheme=https;package=com.microsoft.emmx;end";
-        } else {
-          window.location.href = "microsoft-edge:" + currentUrl;
-        }
-      } else if (!isEdge) {
-        window.location.href = "microsoft-edge:" + currentUrl;
+    openEdgeMobileBtn.onclick = async () => {
+      const url = window.location.href;
+      try { await navigator.clipboard.writeText(url); } catch (_) {}
+      guideBox.classList.add("show");
+      if (/Android/i.test(navigator.userAgent)) {
+        window.location.href = "intent://" + url.replace(/^https?:\/\//, "") + "#Intent;scheme=https;package=com.microsoft.emmx;end";
       } else {
-        voiceGuideBox.classList.toggle("show");
+        window.location.href = "microsoft-edge:" + url;
       }
     };
 
@@ -348,36 +336,19 @@
       voiceSelect.innerHTML = "";
       const viVoices = voices.filter(v => v.lang.toLowerCase().includes("vi"));
       const list = viVoices.length ? viVoices : voices;
-
-      list.forEach((v) => {
+      list.forEach(v => {
         const opt = document.createElement("option");
         opt.value = v.name;
         opt.textContent = `${v.name} (${v.lang})`;
-        if (v.name.includes("HoaiMy") || v.name.includes("NamMinh")) {
-          opt.selected = true;
-        }
+        if (v.name.includes("HoaiMy") || v.name.includes("NamMinh")) opt.selected = true;
         voiceSelect.appendChild(opt);
       });
     }
     loadVoices();
-    if (typeof speechSynthesis !== "undefined") {
-      speechSynthesis.onvoiceschanged = loadVoices;
-    }
-
-    function cleanMarkdown(text) {
-      return text
-        .replace(/^#+\s*/g, "")
-        .replace(/\*\*/g, "")
-        .replace(/^\s*[-*•]\s+/g, "")
-        .trim();
-    }
+    if (typeof speechSynthesis !== "undefined") speechSynthesis.onvoiceschanged = loadVoices;
 
     function removeAccents(str) {
-      return str
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .replace(/đ/g, "d")
-        .replace(/Đ/g, "D");
+      return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D");
     }
 
     function escapeHtml(str) {
@@ -392,8 +363,7 @@
       const needle = caseSensitive ? normQuery : normQuery.toLowerCase();
       if (!needle) return escapeHtml(line);
 
-      let result = "";
-      let i = 0;
+      let result = "", i = 0;
       while (i < line.length) {
         const idx = haystack.indexOf(needle, i);
         if (idx === -1) {
@@ -411,31 +381,28 @@
       try {
         const apiUrl = `https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`;
         const res = await fetch(apiUrl);
-        if (!res.ok) throw new Error("Không thể kết nối GitHub API.");
+        if (!res.ok) throw new Error("Không thể tải cây thư mục từ GitHub API.");
         const data = await res.json();
 
         const files = (data.tree || []).filter(
-          (item) => item.type === "blob" && !IGNORE_FILES.has(item.path)
+          item => item.type === "blob" && !IGNORE_FILES.has(item.path)
         );
 
-        statusEl.textContent = `Đang tải nội dung ${files.length} tệp...`;
+        statusEl.textContent = `Đang tải ${files.length} tệp...`;
 
         docs = await Promise.all(
-          files.map(async (f) => {
-            const rawUrl = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/${encodeURIComponent(f.path).replace(/%2F/g, "/")}`;
-            const htmlUrl = `https://github.com/${OWNER}/${REPO}/blob/${BRANCH}/${encodeURIComponent(f.path).replace(/%2F/g, "/")}`;
+          files.map(async f => {
+            const encoded = encodeURIComponent(f.path).replace(/%2F/g, "/");
+            const rawUrl = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/${encoded}`;
+            const htmlUrl = `https://github.com/${OWNER}/${REPO}/blob/${BRANCH}/${encoded}`;
             const textRes = await fetch(rawUrl);
             const text = textRes.ok ? await textRes.text() : "";
-            return {
-              name: f.path,
-              htmlUrl,
-              lines: text.split(/\r?\n/)
-            };
+            return { name: f.path, htmlUrl, lines: text.split(/\r?\n/) };
           })
         );
 
         if (docs.length > 0) selectedFile = docs[0].name;
-        statusEl.textContent = `Đã tải xong ${docs.length} tệp. Bấm vào tên tệp để xem & nghe đọc, hoặc gõ từ khóa để tìm.`;
+        statusEl.textContent = `Đã tải xong ${docs.length} tệp. Nhập ký tự/từ khóa để tìm kiếm.`;
         renderFileBadges();
         renderResults();
       } catch (err) {
@@ -448,20 +415,16 @@
       const allBtn = document.createElement("span");
       allBtn.className = "file-badge" + (selectedFile === null ? " active" : "");
       allBtn.textContent = `Tất cả (${docs.length})`;
-      allBtn.onclick = () => {
-        selectedFile = null;
-        renderFileBadges();
-        renderResults();
-      };
+      allBtn.onclick = () => { selectedFile = null; renderFileBadges(); renderResults(); };
       fileListEl.appendChild(allBtn);
 
-      docs.forEach((doc) => {
+      docs.forEach(doc => {
         const badge = document.createElement("span");
         badge.className = "file-badge" + (selectedFile === doc.name ? " active" : "");
         badge.textContent = doc.name;
         badge.onclick = () => {
           stopReading();
-          selectedFile = doc.name;
+          selectedFile = selectedFile === doc.name ? null : doc.name;
           renderFileBadges();
           renderResults();
         };
@@ -473,11 +436,7 @@
       const rawQuery = searchInput.value.trim();
       const ignoreAccents = ignoreAccentsEl.checked;
       const caseSensitive = caseSensitiveEl.checked;
-      const cleanMode = cleanReadModeEl.checked;
-
-      const targetDocs = selectedFile
-        ? docs.filter((d) => d.name === selectedFile)
-        : docs;
+      const targetDocs = selectedFile ? docs.filter(d => d.name === selectedFile) : docs;
 
       if (!rawQuery) {
         if (selectedFile && targetDocs.length) {
@@ -486,20 +445,15 @@
             <div class="result-card">
               <div class="result-header">
                 <a class="result-title" href="${doc.htmlUrl}" target="_blank">${escapeHtml(doc.name)}</a>
-                <span style="color:var(--muted);font-size:0.82rem;">Bấm vào dòng bất kỳ để đọc từ dòng đó</span>
+                <span class="match-count">${doc.lines.length} dòng</span>
               </div>
-              ${doc.lines
-                .map((line, idx) => {
-                  const displayLine = cleanMode ? cleanMarkdown(line) : line;
-                  if (!displayLine.trim()) return "";
-                  const numTag = cleanMode ? "" : `<span class="line-num">${idx + 1}</span>`;
-                  return `<div class="snippet" data-read-idx="${idx}">${numTag}${escapeHtml(displayLine)}</div>`;
-                })
-                .join("")}
+              ${doc.lines.map((line, idx) =>
+                `<div class="snippet"><span class="line-num">${idx + 1}</span>${escapeHtml(line)}</div>`
+              ).join("")}
             </div>`;
-          attachLineClickEvents();
+          bindReadClicks();
         } else {
-          resultsEl.innerHTML = `<p style="color:var(--muted);">Hãy chọn một tệp ở danh sách phía trên để hiển thị nội dung và nghe đọc.</p>`;
+          resultsEl.innerHTML = "";
         }
         return;
       }
@@ -507,19 +461,16 @@
       let normQuery = ignoreAccents ? removeAccents(rawQuery) : rawQuery;
       if (!caseSensitive) normQuery = normQuery.toLowerCase();
 
-      let totalMatches = 0;
-      let matchedFiles = 0;
-      let html = "";
+      let totalMatches = 0, matchedFiles = 0, html = "";
 
-      targetDocs.forEach((doc) => {
+      targetDocs.forEach(doc => {
         const matchedLines = [];
         doc.lines.forEach((line, idx) => {
-          const displayLine = cleanMode ? cleanMarkdown(line) : line;
-          if (!displayLine.trim()) return;
-          let normLine = ignoreAccents ? removeAccents(displayLine) : displayLine;
+          if (!line.trim()) return;
+          let normLine = ignoreAccents ? removeAccents(line) : line;
           if (!caseSensitive) normLine = normLine.toLowerCase();
           if (normLine.includes(normQuery)) {
-            matchedLines.push({ lineNum: idx + 1, text: displayLine });
+            matchedLines.push({ lineNum: idx + 1, text: line });
           }
         });
 
@@ -530,27 +481,23 @@
             <div class="result-card">
               <div class="result-header">
                 <a class="result-title" href="${doc.htmlUrl}" target="_blank">${escapeHtml(doc.name)}</a>
-                <span style="color:var(--muted);font-size:0.82rem;">${matchedLines.length} dòng khớp</span>
+                <span class="match-count">${matchedLines.length} dòng khớp</span>
               </div>
-              ${matchedLines
-                .map((m) => {
-                  const numTag = cleanMode ? "" : `<span class="line-num">#${m.lineNum}</span>`;
-                  return `<div class="snippet">${numTag}${highlightText(m.text, rawQuery, ignoreAccents, caseSensitive)}</div>`;
-                })
-                .join("")}
+              ${matchedLines.map(m =>
+                `<div class="snippet"><span class="line-num">#${m.lineNum}</span>${highlightText(m.text, rawQuery, ignoreAccents, caseSensitive)}</div>`
+              ).join("")}
             </div>`;
         }
       });
 
       statusEl.textContent = `Tìm thấy ${totalMatches} dòng khớp trong ${matchedFiles} tệp cho "${rawQuery}".`;
-      resultsEl.innerHTML = html || `<p style="color:var(--muted);">Không tìm thấy kết quả phù hợp.</p>`;
-      attachLineClickEvents();
+      resultsEl.innerHTML = html || `<p style="color: var(--muted);">Không tìm thấy kết quả nào phù hợp.</p>`;
+      bindReadClicks();
     }
 
-    function attachLineClickEvents() {
-      const snippets = Array.from(document.querySelectorAll(".snippet"));
-      snippets.forEach((el, index) => {
-        el.onclick = () => startReadingFrom(index);
+    function bindReadClicks() {
+      document.querySelectorAll(".snippet").forEach((el, idx) => {
+        el.onclick = () => startReadingFrom(idx);
       });
     }
 
@@ -563,12 +510,11 @@
     function startReadingFrom(startIndex = 0) {
       const snippets = Array.from(document.querySelectorAll(".snippet"));
       if (!snippets.length) return;
-
       stopReading();
       isReading = true;
       currentLineIdx = startIndex;
 
-      function speakNext() {
+      function next() {
         if (!isReading || currentLineIdx >= snippets.length) {
           stopReading();
           return;
@@ -578,38 +524,22 @@
         el.classList.add("reading");
         el.scrollIntoView({ behavior: "smooth", block: "center" });
 
-        const textToSpeak = el.textContent.trim();
-        if (!textToSpeak) {
-          currentLineIdx++;
-          speakNext();
-          return;
-        }
+        const cleanText = el.textContent.replace(/^#?\d+\s*/, "").replace(/[#*`]+/g, " ").trim();
+        if (!cleanText) { currentLineIdx++; next(); return; }
 
-        const utter = new SpeechSynthesisUtterance(textToSpeak);
-        const chosenVoice = voices.find(v => v.name === voiceSelect.value);
-        if (chosenVoice) utter.voice = chosenVoice;
-        utter.lang = "vi-VN";
-        utter.rate = parseFloat(rateSelect.value) || 1;
-
-        utter.onend = () => {
-          if (isReading) {
-            currentLineIdx++;
-            speakNext();
-          }
-        };
-        utter.onerror = () => {
-          if (isReading) {
-            currentLineIdx++;
-            speakNext();
-          }
-        };
-        speechSynthesis.speak(utter);
+        const u = new SpeechSynthesisUtterance(cleanText);
+        const chosen = voices.find(v => v.name === voiceSelect.value);
+        if (chosen) u.voice = chosen;
+        u.lang = "vi-VN";
+        u.rate = parseFloat(rateSelect.value) || 1;
+        u.onend = () => { if (isReading) { currentLineIdx++; next(); } };
+        u.onerror = () => { if (isReading) { currentLineIdx++; next(); } };
+        speechSynthesis.speak(u);
       }
-
-      speakNext();
+      next();
     }
 
-    playAllBtn.onclick = () => startReadingFrom(0);
+    playBtn.onclick = () => startReadingFrom(0);
     pauseBtn.onclick = () => {
       if (speechSynthesis.paused) speechSynthesis.resume();
       else if (speechSynthesis.speaking) speechSynthesis.pause();
@@ -619,7 +549,6 @@
     searchInput.addEventListener("input", () => { stopReading(); renderResults(); });
     ignoreAccentsEl.addEventListener("change", renderResults);
     caseSensitiveEl.addEventListener("change", renderResults);
-    cleanReadModeEl.addEventListener("change", renderResults);
     clearBtn.addEventListener("click", () => {
       stopReading();
       searchInput.value = "";
