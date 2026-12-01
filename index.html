@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tìm kiếm tài liệu - txt-nghe-doc</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --highlight: #f2cc60;
+      --highlight-bg: rgba(242, 204, 96, 0.25);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 16px 60px;
+    }
+    header {
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 1.4rem;
+      color: var(--accent);
+    }
+    header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .search-box {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--bg);
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 16px;
+    }
+    .input-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    input[type="text"] {
+      flex: 1;
+      min-width: 240px;
+      padding: 12px 14px;
+      font-size: 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      outline: none;
+    }
+    input[type="text"]:focus {
+      border-color: var(--accent);
+    }
+    .options {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-top: 8px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .options label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+    .status {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .file-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 20px;
+    }
+    .file-badge {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .file-badge:hover, .file-badge.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .result-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+    }
+    .result-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      gap: 8px;
+    }
+    .result-title {
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-word;
+    }
+    .result-title:hover {
+      text-decoration: underline;
+    }
+    .match-count {
+      font-size: 0.8rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .snippet {
+      font-size: 0.93rem;
+      padding: 6px 0;
+      border-bottom: 1px dashed #262c34;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .snippet:last-child {
+      border-bottom: none;
+    }
+    .line-num {
+      color: var(--muted);
+      font-size: 0.8rem;
+      margin-right: 8px;
+      user-select: none;
+    }
+    mark {
+      background: var(--highlight-bg);
+      color: var(--highlight);
+      padding: 0 2px;
+      border-radius: 3px;
+      font-weight: 600;
+    }
+    .btn-clear {
+      padding: 0 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .btn-clear:hover {
+      border-color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Tra cứu nhanh: txt-nghe-doc</h1>
+      <p>Kho lưu trữ của <strong>namnguyen7133-png</strong> — Tự động tải và tìm kiếm nội dung trong toàn bộ các tệp.</p>
+    </header>
+
+    <div class="search-box">
+      <div class="input-row">
+        <input type="text" id="searchInput" placeholder="Nhập từ khóa hoặc ký tự cần tìm (ví dụ: cấu, xin tiền, 6 tuổi...)" autocomplete="off" />
+        <button class="btn-clear" id="clearBtn" title="Xóa ô tìm kiếm">Xóa</button>
+      </div>
+      <div class="options">
+        <label><input type="checkbox" id="ignoreAccents" checked /> Tìm không phân biệt dấu tiếng Việt</label>
+        <label><input type="checkbox" id="caseSensitive" /> Phân biệt chữ HOA / thường</label>
+      </div>
+    </div>
+
+    <div class="status" id="status">Đang tải danh sách tệp từ GitHub...</div>
+    <div class="file-list" id="fileList"></div>
+    <div id="results"></div>
+  </div>
+
+  <script>
+    const OWNER = "namnguyen7133-png";
+    const REPO = "txt-nghe-doc";
+    const BRANCH = "main";
+    const IGNORE_FILES = new Set(["index.html", "README.md", ".gitignore"]);
+
+    const searchInput = document.getElementById("searchInput");
+    const ignoreAccentsEl = document.getElementById("ignoreAccents");
+    const caseSensitiveEl = document.getElementById("caseSensitive");
+    const statusEl = document.getElementById("status");
+    const fileListEl = document.getElementById("fileList");
+    const resultsEl = document.getElementById("results");
+    const clearBtn = document.getElementById("clearBtn");
+
+    let docs = []; // { name, url, htmlUrl, lines }
+    let selectedFile = null;
+
+    function removeAccents(str) {
+      return str
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/đ/g, "d")
+        .replace(/Đ/g, "D");
+    }
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
+    function highlightText(line, query, ignoreAccents, caseSensitive) {
+      if (!query) return escapeHtml(line);
+      const normLine = ignoreAccents ? removeAccents(line) : line;
+      const normQuery = ignoreAccents ? removeAccents(query) : query;
+
+      const haystack = caseSensitive ? normLine : normLine.toLowerCase();
+      const needle = caseSensitive ? normQuery : normQuery.toLowerCase();
+
+      if (!needle) return escapeHtml(line);
+
+      let result = "";
+      let i = 0;
+      while (i < line.length) {
+        const idx = haystack.indexOf(needle, i);
+        if (idx === -1) {
+          result += escapeHtml(line.slice(i));
+          break;
+        }
+        result += escapeHtml(line.slice(i, idx));
+        result += `<mark>${escapeHtml(line.slice(idx, idx + needle.length))}</mark>`;
+        i = idx + needle.length;
+      }
+      return result;
+    }
+
+    async function loadRepoFiles() {
+      try {
+        const apiUrl = `https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`;
+        const res = await fetch(apiUrl);
+        if (!res.ok) throw new Error("Không thể kết nối GitHub API (có thể đã chạm giới hạn lượt gọi).");
+        const data = await res.json();
+
+        const files = (data.tree || []).filter(
+          (item) => item.type === "blob" && !IGNORE_FILES.has(item.path)
+        );
+
+        statusEl.textContent = `Đang tải nội dung ${files.length} tệp...`;
+
+        const loaded = await Promise.all(
+          files.map(async (f) => {
+            const rawUrl = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/${encodeURIComponent(f.path).replace(/%2F/g, "/")}`;
+            const htmlUrl = `https://github.com/${OWNER}/${REPO}/blob/${BRANCH}/${encodeURIComponent(f.path).replace(/%2F/g, "/")}`;
+            const textRes = await fetch(rawUrl);
+            const text = textRes.ok ? await textRes.text() : "";
+            return {
+              name: f.path,
+              htmlUrl,
+              lines: text.split(/\r?\n/)
+            };
+          })
+        );
+
+        docs = loaded;
+        statusEl.textContent = `Đã tải xong ${docs.length} tệp. Nhập từ khóa vào ô phía trên để tìm kiếm.`;
+        renderFileBadges();
+        renderResults();
+      } catch (err) {
+        statusEl.textContent = "Lỗi: " + err.message;
+      }
+    }
+
+    function renderFileBadges() {
+      fileListEl.innerHTML = "";
+      const allBtn = document.createElement("span");
+      allBtn.className = "file-badge" + (selectedFile === null ? " active" : "");
+      allBtn.textContent = `Tất cả (${docs.length})`;
+      allBtn.onclick = () => {
+        selectedFile = null;
+        renderFileBadges();
+        renderResults();
+      };
+      fileListEl.appendChild(allBtn);
+
+      docs.forEach((doc) => {
+        const badge = document.createElement("span");
+        badge.className = "file-badge" + (selectedFile === doc.name ? " active" : "");
+        badge.textContent = doc.name;
+        badge.onclick = () => {
+          selectedFile = selectedFile === doc.name ? null : doc.name;
+          renderFileBadges();
+          renderResults();
+        };
+        fileListEl.appendChild(badge);
+      });
+    }
+
+    function renderResults() {
+      const rawQuery = searchInput.value.trim();
+      const ignoreAccents = ignoreAccentsEl.checked;
+      const caseSensitive = caseSensitiveEl.checked;
+
+      const targetDocs = selectedFile
+        ? docs.filter((d) => d.name === selectedFile)
+        : docs;
+
+      if (!rawQuery) {
+        if (selectedFile && targetDocs.length) {
+          const doc = targetDocs[0];
+          resultsEl.innerHTML = `
+            <div class="result-card">
+              <div class="result-header">
+                <a class="result-title" href="${doc.htmlUrl}" target="_blank">${escapeHtml(doc.name)}</a>
+                <span class="match-count">${doc.lines.length} dòng</span>
+              </div>
+              ${doc.lines
+                .map((line, idx) => `<div class="snippet"><span class="line-num">${idx + 1}</span>${escapeHtml(line)}</div>`)
+                .join("")}
+            </div>`;
+        } else {
+          resultsEl.innerHTML = "";
+        }
+        return;
+      }
+
+      let normQuery = ignoreAccents ? removeAccents(rawQuery) : rawQuery;
+      if (!caseSensitive) normQuery = normQuery.toLowerCase();
+
+      let totalMatches = 0;
+      let matchedFiles = 0;
+      let html = "";
+
+      targetDocs.forEach((doc) => {
+        const matchedLines = [];
+        doc.lines.forEach((line, idx) => {
+          if (!line.trim()) return;
+          let normLine = ignoreAccents ? removeAccents(line) : line;
+          if (!caseSensitive) normLine = normLine.toLowerCase();
+          if (normLine.includes(normQuery)) {
+            matchedLines.push({ lineNum: idx + 1, text: line });
+          }
+        });
+
+        if (matchedLines.length > 0) {
+          matchedFiles++;
+          totalMatches += matchedLines.length;
+          html += `
+            <div class="result-card">
+              <div class="result-header">
+                <a class="result-title" href="${doc.htmlUrl}" target="_blank">${escapeHtml(doc.name)}</a>
+                <span class="match-count">${matchedLines.length} dòng khớp</span>
+              </div>
+              ${matchedLines
+                .map(
+                  (m) =>
+                    `<div class="snippet"><span class="line-num">#${m.lineNum}</span>${highlightText(
+                      m.text,
+                      rawQuery,
+                      ignoreAccents,
+                      caseSensitive
+                    )}</div>`
+                )
+                .join("")}
+            </div>`;
+        }
+      });
+
+      statusEl.textContent = `Tìm thấy ${totalMatches} dòng khớp trong ${matchedFiles} tệp cho từ khóa "${rawQuery}".`;
+      resultsEl.innerHTML = html || `<p style="color: var(--muted);">Không tìm thấy kết quả nào phù hợp.</p>`;
+    }
+
+    searchInput.addEventListener("input", renderResults);
+    ignoreAccentsEl.addEventListener("change", renderResults);
+    caseSensitiveEl.addEventListener("change", renderResults);
+    clearBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      searchInput.focus();
+      renderResults();
+    });
+
+    loadRepoFiles();
+  </script>
+</body>
+</html>
