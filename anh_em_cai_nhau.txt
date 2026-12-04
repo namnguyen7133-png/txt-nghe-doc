@@ -1,192 +1,192 @@
-# 183 CẶP TÌNH HUỐNG → CÁCH GIẢI QUYẾT (Phần 1/4: 1–46)
+ 183 CẶP TÌNH HUỐNG  CÁCH GIẢI QUYẾT (Phần 1/4: 1–46)
 
-1. **Tình huống:** Con gái có tài khoản riêng, cha mẹ ốm nặng nhưng viện phí do cha mẹ tự lo. → **Giải quyết:** Họp gia đình ôn hòa, lập bảng chi phí minh bạch, thống nhất mức đóng góp theo thu nhập, không xúc phạm nhau.
-2. **Tình huống:** Con gái có tiền tiết kiệm, mẹ mổ cấp cứu nhưng con nói "bận công việc". → **Giải quyết:** Phân công ca trực theo lịch tuần, người bận thì góp tiền thuê điều dưỡng, ghi biên bản có chữ ký các bên.
-3. **Tình huống:** Con gái có lương cao, cha nằm ICU nhưng không đến thăm. → **Giải quyết:** Mời trưởng họ làm trung gian, nhắc mục tiêu chung là cha khỏe, thống nhất lịch thăm tối thiểu mỗi tuần.
-4. **Tình huống:** Con gái có tiền riêng, mẹ ốm dài ngày nhưng thuê người ngoài chăm thay. → **Giải quyết:** Ghi nhận công sức bằng tiền bù hợp lý, công khai sao kê quỹ, người ở xa góp tiền người ở gần góp công.
-5. **Tình huống:** Con gái có tài khoản riêng, cha mẹ ốm nhưng con chuyển khoản ít tiền rồi thôi. → **Giải quyết:** Lập sổ theo dõi chi phí công khai, chuyển khoản ghi chú rõ mục đích, giữ hóa đơn chứng từ đầy đủ.
-6. **Tình huống:** Con gái có tiền, mẹ nhập viện nhưng con đi du lịch. → **Giải quyết:** Đặt lịch họp định kỳ hàng tháng, phân công người đại diện phát ngôn, không bóc phốt trên mạng xã hội.
-7. **Tình huống:** Con gái có tiền riêng, cha mẹ ốm nhưng con nói "có anh trai lo". → **Giải quyết:** Không phân biệt con trai con gái khi chia trách nhiệm, bầu thủ quỹ và người kiểm soát quỹ độc lập.
-8. **Tình huống:** Con gái có tiền, mẹ ốm nhưng con không xin nghỉ phép. → **Giải quyết:** Thống nhất ai lo tiền ai lo công, quy đổi hợp lý, người không nghỉ được thì bù bằng chi phí thuê người chăm.
-9. **Tình huống:** Con gái có tiền, cha mổ nhưng con không ký giấy đồng ý. → **Giải quyết:** Lập giấy ủy quyền hợp pháp, thống nhất người đại diện ký hồ sơ bệnh viện, hỏi ý kiến bác sĩ trước khi quyết định.
-10. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con chặn liên lạc. → **Giải quyết:** Giữ kênh đối thoại, không chặn liên lạc, mời hòa giải viên của tòa án hoặc tổ chức hòa giải cơ sở.
-11. **Tình huống:** Con gái có tiền, cha ốm nhưng con nói "tôi không có nghĩa vụ". → **Giải quyết:** Mời luật sư tư vấn quyền và nghĩa vụ theo pháp luật, ưu tiên hòa giải trước khi khởi kiện.
-12. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con đùn đẩy cho em. → **Giải quyết:** Họp gia đình có biên bản, phân công rõ ràng, mời tổ trưởng dân phố chứng kiến.
-13. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con chỉ gọi điện hỏi thăm. → **Giải quyết:** Thống nhất lịch thăm trực tiếp tối thiểu, ghi nhận công khai đóng góp của nhau trước họ hàng.
-14. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đóng viện phí. → **Giải quyết:** Lập quỹ chăm sóc cha mẹ, công khai sao kê mỗi tháng, mời hội phụ nữ địa phương hỗ trợ giám sát.
-15. **Tình huống:** Con gái có tiền, cha ốm nhưng con nói "tiền đó để mua nhà". → **Giải quyết:** Thỏa thuận mức đóng góp theo thu nhập, miễn giảm cho người thu nhập thấp và bù bằng công sức.
-16. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đưa đón. → **Giải quyết:** Lập lịch đưa đón luân phiên, người không đưa đón được thì đặt xe công nghệ và thanh toán.
-17. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không mua thuốc. → **Giải quyết:** Cử người phụ trách mua thuốc, giữ hóa đơn, hoàn tiền từ quỹ chung minh bạch.
-18. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không nấu cơm. → **Giải quyết:** Thuê người nấu hoặc đặt suất ăn bệnh viện, chia chi phí theo tỷ lệ đã thỏa thuận.
-19. **Tình huống:** Con gái có tiền, cha ốm nhưng con không dọn dẹp. → **Giải quyết:** Phân công ca dọn dẹp theo tuần, thuê người dọn khi không ai làm được, chi từ quỹ chung.
-20. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không ở lại đêm. → **Giải quyết:** Lập lịch trực đêm luân phiên công bằng, thuê điều dưỡng trực thay nếu cần.
-21. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không báo tin cho họ hàng. → **Giải quyết:** Lập nhóm chat gia đình chỉ bàn việc chăm cha mẹ, cử người đại diện thông báo thống nhất.
-22. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con nói "tôi đã cho tiền rồi". → **Giải quyết:** Quy đổi công sức ra tiền hợp lý, ghi nhận cả tiền và công, không coi công chăm sóc là miễn phí đương nhiên.
-23. **Tình huống:** Con gái có tiền, cha ốm nhưng con không đến viện. → **Giải quyết:** Mời hòa giải viên, thống nhất lịch thăm tối thiểu, ghi biên bản cam kết thực hiện.
-24. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu trách nhiệm. → **Giải quyết:** Mời công an khu vực hòa giải cơ sở, lập biên bản có chữ ký, nhắc nghĩa vụ pháp lý với cha mẹ.
-25. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con nói "ai nuôi tôi thì người đó lo". → **Giải quyết:** Tư vấn luật về nghĩa vụ cấp dưỡng cha mẹ, ưu tiên hòa giải gia đình trước.
-26. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chia sẻ chi phí. → **Giải quyết:** Lập bảng chi phí minh bạch, bầu thủ quỹ, công khai sao kê hàng tháng.
-27. **Tình huống:** Con gái có tiền, cha ốm nhưng con không hỏi bác sĩ. → **Giải quyết:** Cử người đại diện trao đổi với bác sĩ, ghi chép lại và chia sẻ trong nhóm chat gia đình.
-28. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không ký giấy xuất viện. → **Giải quyết:** Lập giấy ủy quyền, thống nhất người đại diện ký hồ sơ, tránh tranh cãi tại bệnh viện.
-29. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không đưa đi tái khám. → **Giải quyết:** Lập lịch tái khám chung, phân công người đưa đón, nhắc nhau qua nhóm chat.
-30. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua bảo hiểm. → **Giải quyết:** Họp gia đình bàn mua bảo hiểm y tế bổ sung, chia chi phí công bằng, ghi biên bản.
-31. **Tình huống:** Con gái có tiền, cha ốm nhưng con nói "tôi không có thời gian". → **Giải quyết:** Người không có thời gian góp tiền thuê điều dưỡng, người có thời gian góp công, quy đổi hợp lý.
-32. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không thuê người chăm. → **Giải quyết:** Chia chi phí thuê điều dưỡng theo tỷ lệ thỏa thuận, công khai hóa đơn.
-33. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không đến thăm lần nào. → **Giải quyết:** Mời trưởng họ và tổ trưởng dân phố chứng kiến, lập biên bản cam kết lịch thăm.
-34. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không gửi tiền. → **Giải quyết:** Lập quỹ chăm sóc, chuyển khoản ghi chú rõ mục đích, công khai sao kê.
-35. **Tình huống:** Con gái có tiền, cha ốm nhưng con nói "tôi phải lo con tôi". → **Giải quyết:** Thỏa thuận mức đóng góp theo thu nhập, miễn giảm hợp lý, bù bằng công sức thay vì trả thù.
-36. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không nghe máy. → **Giải quyết:** Gặp trực tiếp thay vì nhắn tin tranh cãi, mời hòa giải viên trung gian.
-37. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không về quê. → **Giải quyết:** Người ở xa góp tiền, người ở gần góp công, ghi nhận công khai đóng góp của nhau.
-38. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không nhờ người thân. → **Giải quyết:** Lập nhóm chat gia đình, phân công rõ ràng, mời họ hàng hỗ trợ khi cần.
-39. **Tình huống:** Con gái có tiền, cha ốm nhưng con không đóng tiền giường. → **Giải quyết:** Lập sổ theo dõi chi phí, bầu thủ quỹ, công khai sao kê mỗi tháng.
-40. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua đồ ăn. → **Giải quyết:** Phân công người mua đồ ăn theo ca, giữ hóa đơn, hoàn tiền từ quỹ chung.
-41. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không giặt quần áo. → **Giải quyết:** Thuê người giặt hoặc phân công luân phiên, chi từ quỹ chung minh bạch.
-42. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không tắm cho mẹ. → **Giải quyết:** Thuê điều dưỡng nữ hỗ trợ, chia chi phí, tôn trọng sự riêng tư của mẹ.
-43. **Tình huống:** Con gái có tiền, cha ốm nhưng con không đỡ cha đi lại. → **Giải quyết:** Phân công ca đỡ cha đi lại, thuê người hỗ trợ khi không ai làm được.
-44. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không nhắc uống thuốc. → **Giải quyết:** Lập bảng nhắc thuốc chung, phân công người nhắc theo ca, ghi chép lại.
-45. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không đưa đi xét nghiệm. → **Giải quyết:** Lập lịch xét nghiệm, phân công người đưa đón, nhắc nhau qua nhóm chat.
-46. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không thanh toán viện phí. → **Giải quyết:** Lập quỹ chăm sóc, công khai sao kê, mời hội phụ nữ giám sát.
-# 183 CẶP TÌNH HUỐNG → CÁCH GIẢI QUYẾT (Phần 2/4: 47–92)
+1. Tình huống: Con gái có tài khoản riêng, cha mẹ ốm nặng nhưng viện phí do cha mẹ tự lo.  Giải quyết: Họp gia đình ôn hòa, lập bảng chi phí minh bạch, thống nhất mức đóng góp theo thu nhập, không xúc phạm nhau.
+2. Tình huống: Con gái có tiền tiết kiệm, mẹ mổ cấp cứu nhưng con nói bận công việc.  Giải quyết: Phân công ca trực theo lịch tuần, người bận thì góp tiền thuê điều dưỡng, ghi biên bản có chữ ký các bên.
+3. Tình huống: Con gái có lương cao, cha nằm ICU nhưng không đến thăm.  Giải quyết: Mời trưởng họ làm trung gian, nhắc mục tiêu chung là cha khỏe, thống nhất lịch thăm tối thiểu mỗi tuần.
+4. Tình huống: Con gái có tiền riêng, mẹ ốm dài ngày nhưng thuê người ngoài chăm thay.  Giải quyết: Ghi nhận công sức bằng tiền bù hợp lý, công khai sao kê quỹ, người ở xa góp tiền người ở gần góp công.
+5. Tình huống: Con gái có tài khoản riêng, cha mẹ ốm nhưng con chuyển khoản ít tiền rồi thôi.  Giải quyết: Lập sổ theo dõi chi phí công khai, chuyển khoản ghi chú rõ mục đích, giữ hóa đơn chứng từ đầy đủ.
+6. Tình huống: Con gái có tiền, mẹ nhập viện nhưng con đi du lịch.  Giải quyết: Đặt lịch họp định kỳ hàng tháng, phân công người đại diện phát ngôn, không bóc phốt trên mạng xã hội.
+7. Tình huống: Con gái có tiền riêng, cha mẹ ốm nhưng con nói có anh trai lo.  Giải quyết: Không phân biệt con trai con gái khi chia trách nhiệm, bầu thủ quỹ và người kiểm soát quỹ độc lập.
+8. Tình huống: Con gái có tiền, mẹ ốm nhưng con không xin nghỉ phép.  Giải quyết: Thống nhất ai lo tiền ai lo công, quy đổi hợp lý, người không nghỉ được thì bù bằng chi phí thuê người chăm.
+9. Tình huống: Con gái có tiền, cha mổ nhưng con không ký giấy đồng ý.  Giải quyết: Lập giấy ủy quyền hợp pháp, thống nhất người đại diện ký hồ sơ bệnh viện, hỏi ý kiến bác sĩ trước khi quyết định.
+10. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con chặn liên lạc.  Giải quyết: Giữ kênh đối thoại, không chặn liên lạc, mời hòa giải viên của tòa án hoặc tổ chức hòa giải cơ sở.
+11. Tình huống: Con gái có tiền, cha ốm nhưng con nói tôi không có nghĩa vụ.  Giải quyết: Mời luật sư tư vấn quyền và nghĩa vụ theo pháp luật, ưu tiên hòa giải trước khi khởi kiện.
+12. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con đùn đẩy cho em.  Giải quyết: Họp gia đình có biên bản, phân công rõ ràng, mời tổ trưởng dân phố chứng kiến.
+13. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con chỉ gọi điện hỏi thăm.  Giải quyết: Thống nhất lịch thăm trực tiếp tối thiểu, ghi nhận công khai đóng góp của nhau trước họ hàng.
+14. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đóng viện phí.  Giải quyết: Lập quỹ chăm sóc cha mẹ, công khai sao kê mỗi tháng, mời hội phụ nữ địa phương hỗ trợ giám sát.
+15. Tình huống: Con gái có tiền, cha ốm nhưng con nói tiền đó để mua nhà.  Giải quyết: Thỏa thuận mức đóng góp theo thu nhập, miễn giảm cho người thu nhập thấp và bù bằng công sức.
+16. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đưa đón.  Giải quyết: Lập lịch đưa đón luân phiên, người không đưa đón được thì đặt xe công nghệ và thanh toán.
+17. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không mua thuốc.  Giải quyết: Cử người phụ trách mua thuốc, giữ hóa đơn, hoàn tiền từ quỹ chung minh bạch.
+18. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không nấu cơm.  Giải quyết: Thuê người nấu hoặc đặt suất ăn bệnh viện, chia chi phí theo tỷ lệ đã thỏa thuận.
+19. Tình huống: Con gái có tiền, cha ốm nhưng con không dọn dẹp.  Giải quyết: Phân công ca dọn dẹp theo tuần, thuê người dọn khi không ai làm được, chi từ quỹ chung.
+20. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không ở lại đêm.  Giải quyết: Lập lịch trực đêm luân phiên công bằng, thuê điều dưỡng trực thay nếu cần.
+21. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không báo tin cho họ hàng.  Giải quyết: Lập nhóm chat gia đình chỉ bàn việc chăm cha mẹ, cử người đại diện thông báo thống nhất.
+22. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con nói tôi đã cho tiền rồi.  Giải quyết: Quy đổi công sức ra tiền hợp lý, ghi nhận cả tiền và công, không coi công chăm sóc là miễn phí đương nhiên.
+23. Tình huống: Con gái có tiền, cha ốm nhưng con không đến viện.  Giải quyết: Mời hòa giải viên, thống nhất lịch thăm tối thiểu, ghi biên bản cam kết thực hiện.
+24. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu trách nhiệm.  Giải quyết: Mời công an khu vực hòa giải cơ sở, lập biên bản có chữ ký, nhắc nghĩa vụ pháp lý với cha mẹ.
+25. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con nói ai nuôi tôi thì người đó lo.  Giải quyết: Tư vấn luật về nghĩa vụ cấp dưỡng cha mẹ, ưu tiên hòa giải gia đình trước.
+26. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chia sẻ chi phí.  Giải quyết: Lập bảng chi phí minh bạch, bầu thủ quỹ, công khai sao kê hàng tháng.
+27. Tình huống: Con gái có tiền, cha ốm nhưng con không hỏi bác sĩ.  Giải quyết: Cử người đại diện trao đổi với bác sĩ, ghi chép lại và chia sẻ trong nhóm chat gia đình.
+28. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không ký giấy xuất viện.  Giải quyết: Lập giấy ủy quyền, thống nhất người đại diện ký hồ sơ, tránh tranh cãi tại bệnh viện.
+29. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không đưa đi tái khám.  Giải quyết: Lập lịch tái khám chung, phân công người đưa đón, nhắc nhau qua nhóm chat.
+30. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua bảo hiểm.  Giải quyết: Họp gia đình bàn mua bảo hiểm y tế bổ sung, chia chi phí công bằng, ghi biên bản.
+31. Tình huống: Con gái có tiền, cha ốm nhưng con nói tôi không có thời gian.  Giải quyết: Người không có thời gian góp tiền thuê điều dưỡng, người có thời gian góp công, quy đổi hợp lý.
+32. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không thuê người chăm.  Giải quyết: Chia chi phí thuê điều dưỡng theo tỷ lệ thỏa thuận, công khai hóa đơn.
+33. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không đến thăm lần nào.  Giải quyết: Mời trưởng họ và tổ trưởng dân phố chứng kiến, lập biên bản cam kết lịch thăm.
+34. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không gửi tiền.  Giải quyết: Lập quỹ chăm sóc, chuyển khoản ghi chú rõ mục đích, công khai sao kê.
+35. Tình huống: Con gái có tiền, cha ốm nhưng con nói tôi phải lo con tôi.  Giải quyết: Thỏa thuận mức đóng góp theo thu nhập, miễn giảm hợp lý, bù bằng công sức thay vì trả thù.
+36. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không nghe máy.  Giải quyết: Gặp trực tiếp thay vì nhắn tin tranh cãi, mời hòa giải viên trung gian.
+37. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không về quê.  Giải quyết: Người ở xa góp tiền, người ở gần góp công, ghi nhận công khai đóng góp của nhau.
+38. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không nhờ người thân.  Giải quyết: Lập nhóm chat gia đình, phân công rõ ràng, mời họ hàng hỗ trợ khi cần.
+39. Tình huống: Con gái có tiền, cha ốm nhưng con không đóng tiền giường.  Giải quyết: Lập sổ theo dõi chi phí, bầu thủ quỹ, công khai sao kê mỗi tháng.
+40. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua đồ ăn.  Giải quyết: Phân công người mua đồ ăn theo ca, giữ hóa đơn, hoàn tiền từ quỹ chung.
+41. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không giặt quần áo.  Giải quyết: Thuê người giặt hoặc phân công luân phiên, chi từ quỹ chung minh bạch.
+42. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không tắm cho mẹ.  Giải quyết: Thuê điều dưỡng nữ hỗ trợ, chia chi phí, tôn trọng sự riêng tư của mẹ.
+43. Tình huống: Con gái có tiền, cha ốm nhưng con không đỡ cha đi lại.  Giải quyết: Phân công ca đỡ cha đi lại, thuê người hỗ trợ khi không ai làm được.
+44. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không nhắc uống thuốc.  Giải quyết: Lập bảng nhắc thuốc chung, phân công người nhắc theo ca, ghi chép lại.
+45. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không đưa đi xét nghiệm.  Giải quyết: Lập lịch xét nghiệm, phân công người đưa đón, nhắc nhau qua nhóm chat.
+46. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không thanh toán viện phí.  Giải quyết: Lập quỹ chăm sóc, công khai sao kê, mời hội phụ nữ giám sát.
+ 183 CẶP TÌNH HUỐNG  CÁCH GIẢI QUYẾT (Phần 2/4: 47–92)
 
-47. **Tình huống:** Con gái có tiền, cha ốm nhưng con nói "tôi không có tiền mặt". → **Giải quyết:** Chuyển khoản qua ngân hàng hoặc ví điện tử, ghi chú rõ mục đích, lưu chứng từ.
-48. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mở tài khoản chung. → **Giải quyết:** Họp gia đình bàn mở tài khoản quỹ chung, bầu thủ quỹ và người kiểm soát.
-49. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không bàn bạc với anh em. → **Giải quyết:** Tổ chức họp định kỳ hàng tháng, mỗi gia đình nhỏ cử một đại diện.
-50. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không lập kế hoạch chăm. → **Giải quyết:** Lập kế hoạch chăm sóc bằng văn bản, phân công rõ người việc, có chữ ký các bên.
-51. **Tình huống:** Con gái có tiền, cha ốm nhưng con không xin giấy nghỉ. → **Giải quyết:** Người không nghỉ được góp tiền thuê người chăm, quy đổi công bằng.
-52. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đến đúng giờ. → **Giải quyết:** Lập lịch trực có giờ cụ thể, nhắc nhau qua nhóm chat, ghi nhận vi phạm nhẹ nhàng.
-53. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không ở lại bệnh viện. → **Giải quyết:** Lập lịch trực đêm luân phiên, thuê điều dưỡng trực thay nếu cần.
-54. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đưa cơm. → **Giải quyết:** Phân công người đưa cơm theo ca, đặt suất ăn bệnh viện khi không ai làm được.
-55. **Tình huống:** Con gái có tiền, cha ốm nhưng con không mua sữa. → **Giải quyết:** Cử người mua đồ dùng, giữ hóa đơn, hoàn tiền từ quỹ chung.
-56. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đóng tiền thuốc. → **Giải quyết:** Lập sổ theo dõi chi phí thuốc, công khai sao kê, chia theo tỷ lệ thỏa thuận.
-57. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không gọi bác sĩ. → **Giải quyết:** Cử người đại diện liên hệ bác sĩ, ghi chép và chia sẻ thông tin trong nhóm chat.
-58. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không ký cam kết. → **Giải quyết:** Mời hòa giải viên, lập biên bản cam kết có chữ ký, mời tổ trưởng chứng kiến.
-59. **Tình huống:** Con gái có tiền, cha ốm nhưng con không đến khi mổ. → **Giải quyết:** Thống nhất lịch có mặt khi mổ, phân công người đại diện ký giấy, không để cha mẹ cô đơn.
-60. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đón về nhà. → **Giải quyết:** Họp gia đình bàn nơi dưỡng bệnh, phân công người đón, chia chi phí đi lại.
-61. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con nói "tôi đang đầu tư". → **Giải quyết:** Thỏa thuận mức đóng góp theo thu nhập, không phán xét cách dùng tiền, chỉ bàn trách nhiệm chăm cha mẹ.
-62. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chia ca trực. → **Giải quyết:** Lập bảng ca trực công bằng, luân phiên cuối tuần, ghi biên bản có chữ ký.
-63. **Tình huống:** Con gái có tiền, cha ốm nhưng con không thuê xe cấp cứu. → **Giải quyết:** Thống nhất số điện thoại cấp cứu chung, phân công người gọi xe, chia chi phí.
-64. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đưa đi khám. → **Giải quyết:** Lập lịch khám, phân công người đưa đón, nhắc nhau qua nhóm chat.
-65. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không mua bảo hiểm y tế. → **Giải quyết:** Họp gia đình bàn mua bảo hiểm, chia chi phí công bằng, ghi biên bản.
-66. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đóng tiền phòng. → **Giải quyết:** Lập quỹ chăm sóc, công khai sao kê, bầu thủ quỹ độc lập.
-67. **Tình huống:** Con gái có tiền, cha ốm nhưng con không đến thăm hỏi. → **Giải quyết:** Mời trưởng họ trung gian, thống nhất lịch thăm tối thiểu, ghi biên bản.
-68. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không gửi lời hỏi thăm. → **Giải quyết:** Nhắc nhau qua nhóm chat, ghi nhận đóng góp tinh thần, không xúc phạm nhau.
-69. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không nhờ hàng xóm. → **Giải quyết:** Lập danh sách người thân hàng xóm hỗ trợ, phân công liên hệ khi khẩn cấp.
-70. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không gọi điện cho bác sĩ. → **Giải quyết:** Cử người đại diện liên hệ bác sĩ, ghi chép và chia sẻ trong nhóm chat.
-71. **Tình huống:** Con gái có tiền, cha ốm nhưng con không đưa đơn thuốc. → **Giải quyết:** Lập sổ theo dõi đơn thuốc, phân công người mua và người nhắc uống.
-72. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không thanh toán dịch vụ. → **Giải quyết:** Lập bảng chi phí dịch vụ, công khai sao kê, chia theo tỷ lệ thỏa thuận.
-73. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không mua đồ dùng. → **Giải quyết:** Cử người mua đồ dùng theo ca, giữ hóa đơn, hoàn tiền từ quỹ chung.
-74. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đưa khăn giấy. → **Giải quyết:** Lập danh sách đồ dùng cần thiết, phân công người mua, chia chi phí.
-75. **Tình huống:** Con gái có tiền, cha ốm nhưng con không đỡ cha dậy. → **Giải quyết:** Phân công ca đỡ cha, thuê người hỗ trợ khi không ai làm được.
-76. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đưa đi vệ sinh. → **Giải quyết:** Thuê điều dưỡng nữ hỗ trợ, chia chi phí, tôn trọng sự riêng tư của mẹ.
-77. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không cho uống nước. → **Giải quyết:** Lập bảng nhắc uống nước, phân công người theo ca, ghi chép lại.
-78. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đút cháo. → **Giải quyết:** Phân công người đút cháo theo ca, thuê điều dưỡng khi cần.
-79. **Tình huống:** Con gái có tiền, cha ốm nhưng con không thay băng. → **Giải quyết:** Thuê điều dưỡng thay băng, chia chi phí, ghi hóa đơn đầy đủ.
-80. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đo huyết áp. → **Giải quyết:** Mua máy đo huyết áp chung, phân công người đo theo ca, ghi chép kết quả.
-81. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không nhắc tái khám. → **Giải quyết:** Lập lịch tái khám chung, nhắc nhau qua nhóm chat, phân công người đưa đón.
-82. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đưa kết quả xét nghiệm. → **Giải quyết:** Chụp ảnh kết quả gửi nhóm chat, lưu bản gốc, cử người đại diện trao đổi bác sĩ.
-83. **Tình huống:** Con gái có tiền, cha ốm nhưng con không đến ký giấy. → **Giải quyết:** Lập giấy ủy quyền hợp pháp, thống nhất người đại diện ký hồ sơ.
-84. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đóng tiền mổ. → **Giải quyết:** Lập quỹ chăm sóc, công khai sao kê, chia theo tỷ lệ thỏa thuận.
-85. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con nói "tôi không rảnh". → **Giải quyết:** Người không rảnh góp tiền thuê điều dưỡng, quy đổi công bằng, ghi biên bản.
-86. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không thuê điều dưỡng. → **Giải quyết:** Chia chi phí thuê điều dưỡng theo tỷ lệ, công khai hóa đơn, bầu người giám sát.
-87. **Tình huống:** Con gái có tiền, cha ốm nhưng con không mua máy đo. → **Giải quyết:** Mua máy đo chung từ quỹ, phân công người đo, ghi chép kết quả.
-88. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đưa đi phục hồi. → **Giải quyết:** Lập lịch phục hồi chức năng, phân công người đưa đón, chia chi phí.
-89. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không đóng tiền xe. → **Giải quyết:** Lập bảng chi phí đi lại, công khai sao kê, chia theo tỷ lệ thỏa thuận.
-90. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua thuốc bổ. → **Giải quyết:** Cử người mua thuốc bổ, giữ hóa đơn, hoàn tiền từ quỹ chung.
-91. **Tình huống:** Con gái có tiền, cha ốm nhưng con không đến thăm buổi tối. → **Giải quyết:** Lập lịch thăm tối luân phiên, ghi biên bản cam kết, mời tổ trưởng chứng kiến.
-92. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không gọi người thân. → **Giải quyết:** Lập danh sách người thân liên hệ, phân công người gọi khi khẩn cấp.
-# 183 CẶP TÌNH HUỐNG → CÁCH GIẢI QUYẾT (Phần 3/4: 93–138)
-# 183 CẶP TÌNH HUỐNG → CÁCH GIẢI QUYẾT (Phần 3/4: 93–138)
+47. Tình huống: Con gái có tiền, cha ốm nhưng con nói tôi không có tiền mặt.  Giải quyết: Chuyển khoản qua ngân hàng hoặc ví điện tử, ghi chú rõ mục đích, lưu chứng từ.
+48. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mở tài khoản chung.  Giải quyết: Họp gia đình bàn mở tài khoản quỹ chung, bầu thủ quỹ và người kiểm soát.
+49. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không bàn bạc với anh em.  Giải quyết: Tổ chức họp định kỳ hàng tháng, mỗi gia đình nhỏ cử một đại diện.
+50. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không lập kế hoạch chăm.  Giải quyết: Lập kế hoạch chăm sóc bằng văn bản, phân công rõ người việc, có chữ ký các bên.
+51. Tình huống: Con gái có tiền, cha ốm nhưng con không xin giấy nghỉ.  Giải quyết: Người không nghỉ được góp tiền thuê người chăm, quy đổi công bằng.
+52. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đến đúng giờ.  Giải quyết: Lập lịch trực có giờ cụ thể, nhắc nhau qua nhóm chat, ghi nhận vi phạm nhẹ nhàng.
+53. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không ở lại bệnh viện.  Giải quyết: Lập lịch trực đêm luân phiên, thuê điều dưỡng trực thay nếu cần.
+54. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đưa cơm.  Giải quyết: Phân công người đưa cơm theo ca, đặt suất ăn bệnh viện khi không ai làm được.
+55. Tình huống: Con gái có tiền, cha ốm nhưng con không mua sữa.  Giải quyết: Cử người mua đồ dùng, giữ hóa đơn, hoàn tiền từ quỹ chung.
+56. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đóng tiền thuốc.  Giải quyết: Lập sổ theo dõi chi phí thuốc, công khai sao kê, chia theo tỷ lệ thỏa thuận.
+57. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không gọi bác sĩ.  Giải quyết: Cử người đại diện liên hệ bác sĩ, ghi chép và chia sẻ thông tin trong nhóm chat.
+58. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không ký cam kết.  Giải quyết: Mời hòa giải viên, lập biên bản cam kết có chữ ký, mời tổ trưởng chứng kiến.
+59. Tình huống: Con gái có tiền, cha ốm nhưng con không đến khi mổ.  Giải quyết: Thống nhất lịch có mặt khi mổ, phân công người đại diện ký giấy, không để cha mẹ cô đơn.
+60. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đón về nhà.  Giải quyết: Họp gia đình bàn nơi dưỡng bệnh, phân công người đón, chia chi phí đi lại.
+61. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con nói tôi đang đầu tư.  Giải quyết: Thỏa thuận mức đóng góp theo thu nhập, không phán xét cách dùng tiền, chỉ bàn trách nhiệm chăm cha mẹ.
+62. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chia ca trực.  Giải quyết: Lập bảng ca trực công bằng, luân phiên cuối tuần, ghi biên bản có chữ ký.
+63. Tình huống: Con gái có tiền, cha ốm nhưng con không thuê xe cấp cứu.  Giải quyết: Thống nhất số điện thoại cấp cứu chung, phân công người gọi xe, chia chi phí.
+64. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đưa đi khám.  Giải quyết: Lập lịch khám, phân công người đưa đón, nhắc nhau qua nhóm chat.
+65. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không mua bảo hiểm y tế.  Giải quyết: Họp gia đình bàn mua bảo hiểm, chia chi phí công bằng, ghi biên bản.
+66. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đóng tiền phòng.  Giải quyết: Lập quỹ chăm sóc, công khai sao kê, bầu thủ quỹ độc lập.
+67. Tình huống: Con gái có tiền, cha ốm nhưng con không đến thăm hỏi.  Giải quyết: Mời trưởng họ trung gian, thống nhất lịch thăm tối thiểu, ghi biên bản.
+68. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không gửi lời hỏi thăm.  Giải quyết: Nhắc nhau qua nhóm chat, ghi nhận đóng góp tinh thần, không xúc phạm nhau.
+69. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không nhờ hàng xóm.  Giải quyết: Lập danh sách người thân hàng xóm hỗ trợ, phân công liên hệ khi khẩn cấp.
+70. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không gọi điện cho bác sĩ.  Giải quyết: Cử người đại diện liên hệ bác sĩ, ghi chép và chia sẻ trong nhóm chat.
+71. Tình huống: Con gái có tiền, cha ốm nhưng con không đưa đơn thuốc.  Giải quyết: Lập sổ theo dõi đơn thuốc, phân công người mua và người nhắc uống.
+72. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không thanh toán dịch vụ.  Giải quyết: Lập bảng chi phí dịch vụ, công khai sao kê, chia theo tỷ lệ thỏa thuận.
+73. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không mua đồ dùng.  Giải quyết: Cử người mua đồ dùng theo ca, giữ hóa đơn, hoàn tiền từ quỹ chung.
+74. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đưa khăn giấy.  Giải quyết: Lập danh sách đồ dùng cần thiết, phân công người mua, chia chi phí.
+75. Tình huống: Con gái có tiền, cha ốm nhưng con không đỡ cha dậy.  Giải quyết: Phân công ca đỡ cha, thuê người hỗ trợ khi không ai làm được.
+76. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đưa đi vệ sinh.  Giải quyết: Thuê điều dưỡng nữ hỗ trợ, chia chi phí, tôn trọng sự riêng tư của mẹ.
+77. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không cho uống nước.  Giải quyết: Lập bảng nhắc uống nước, phân công người theo ca, ghi chép lại.
+78. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đút cháo.  Giải quyết: Phân công người đút cháo theo ca, thuê điều dưỡng khi cần.
+79. Tình huống: Con gái có tiền, cha ốm nhưng con không thay băng.  Giải quyết: Thuê điều dưỡng thay băng, chia chi phí, ghi hóa đơn đầy đủ.
+80. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đo huyết áp.  Giải quyết: Mua máy đo huyết áp chung, phân công người đo theo ca, ghi chép kết quả.
+81. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không nhắc tái khám.  Giải quyết: Lập lịch tái khám chung, nhắc nhau qua nhóm chat, phân công người đưa đón.
+82. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đưa kết quả xét nghiệm.  Giải quyết: Chụp ảnh kết quả gửi nhóm chat, lưu bản gốc, cử người đại diện trao đổi bác sĩ.
+83. Tình huống: Con gái có tiền, cha ốm nhưng con không đến ký giấy.  Giải quyết: Lập giấy ủy quyền hợp pháp, thống nhất người đại diện ký hồ sơ.
+84. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đóng tiền mổ.  Giải quyết: Lập quỹ chăm sóc, công khai sao kê, chia theo tỷ lệ thỏa thuận.
+85. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con nói tôi không rảnh.  Giải quyết: Người không rảnh góp tiền thuê điều dưỡng, quy đổi công bằng, ghi biên bản.
+86. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không thuê điều dưỡng.  Giải quyết: Chia chi phí thuê điều dưỡng theo tỷ lệ, công khai hóa đơn, bầu người giám sát.
+87. Tình huống: Con gái có tiền, cha ốm nhưng con không mua máy đo.  Giải quyết: Mua máy đo chung từ quỹ, phân công người đo, ghi chép kết quả.
+88. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đưa đi phục hồi.  Giải quyết: Lập lịch phục hồi chức năng, phân công người đưa đón, chia chi phí.
+89. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không đóng tiền xe.  Giải quyết: Lập bảng chi phí đi lại, công khai sao kê, chia theo tỷ lệ thỏa thuận.
+90. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua thuốc bổ.  Giải quyết: Cử người mua thuốc bổ, giữ hóa đơn, hoàn tiền từ quỹ chung.
+91. Tình huống: Con gái có tiền, cha ốm nhưng con không đến thăm buổi tối.  Giải quyết: Lập lịch thăm tối luân phiên, ghi biên bản cam kết, mời tổ trưởng chứng kiến.
+92. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không gọi người thân.  Giải quyết: Lập danh sách người thân liên hệ, phân công người gọi khi khẩn cấp.
+ 183 CẶP TÌNH HUỐNG  CÁCH GIẢI QUYẾT (Phần 3/4: 93–138)
+ 183 CẶP TÌNH HUỐNG  CÁCH GIẢI QUYẾT (Phần 3/4: 93–138)
 
-93. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không lập nhóm chat. → **Giải quyết:** Lập nhóm chat gia đình chỉ bàn việc chăm cha mẹ, cấm đưa chuyện riêng vào.
-94. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chia sẻ lịch. → **Giải quyết:** Chia sẻ lịch chăm sóc qua ứng dụng chung, nhắc nhau trước mỗi ca trực.
-95. **Tình huống:** Con gái có tiền, cha ốm nhưng con không đưa tiền mặt. → **Giải quyết:** Chuyển khoản qua ngân hàng hoặc ví điện tử, ghi chú rõ mục đích.
-96. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chuyển khoản. → **Giải quyết:** Thống nhất kênh chuyển tiền chung, ghi chú mục đích, lưu chứng từ.
-97. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không mở sổ theo dõi. → **Giải quyết:** Lập sổ theo dõi chi phí và ca trực, công khai cho cả gia đình.
-98. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không ghi chép chi phí. → **Giải quyết:** Bầu thư ký ghi chép, công khai sao kê mỗi tháng, mời người kiểm soát độc lập.
-99. **Tình huống:** Con gái có tiền, cha ốm nhưng con không bàn với chồng. → **Giải quyết:** Mời chồng cùng họp gia đình, thống nhất quan điểm chung, tránh để người ngoài chia rẽ.
-100. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không bàn với bố. → **Giải quyết:** Hỏi ý kiến bố, tôn trọng quyết định của cha mẹ khi còn minh mẫn.
-101. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không hỏi ý kiến bác sĩ. → **Giải quyết:** Cử người đại diện trao đổi bác sĩ, ghi chép và chia sẻ trong nhóm chat.
-102. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đưa đi siêu âm. → **Giải quyết:** Lập lịch siêu âm, phân công người đưa đón, chia chi phí.
-103. **Tình huống:** Con gái có tiền, cha ốm nhưng con không đưa đi chụp chiếu. → **Giải quyết:** Lập lịch chụp chiếu, phân công người đưa đón, chia chi phí.
-104. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua vé tàu về. → **Giải quyết:** Người ở xa góp tiền vé, người ở gần góp công, ghi nhận công khai.
-105. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không xin nghỉ dài. → **Giải quyết:** Người không nghỉ dài góp tiền thuê người chăm, quy đổi công bằng.
-106. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không thuê xe đưa đón. → **Giải quyết:** Chia chi phí thuê xe, công khai hóa đơn, bầu người giám sát.
-107. **Tình huống:** Con gái có tiền, cha ốm nhưng con không đóng tiền điện nước. → **Giải quyết:** Lập bảng chi phí sinh hoạt, công khai sao kê, chia theo tỷ lệ thỏa thuận.
-108. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua quạt. → **Giải quyết:** Cử người mua đồ dùng, giữ hóa đơn, hoàn tiền từ quỹ chung.
-109. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không mua chăn. → **Giải quyết:** Cử người mua đồ dùng, giữ hóa đơn, hoàn tiền từ quỹ chung.
-110. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua gối. → **Giải quyết:** Cử người mua đồ dùng, giữ hóa đơn, hoàn tiền từ quỹ chung.
-111. **Tình huống:** Con gái có tiền, cha ốm nhưng con không mua khẩu trang. → **Giải quyết:** Cử người mua đồ dùng y tế, giữ hóa đơn, chia chi phí.
-112. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua nước sát khuẩn. → **Giải quyết:** Cử người mua đồ dùng y tế, giữ hóa đơn, chia chi phí.
-113. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không mua găng tay. → **Giải quyết:** Cử người mua đồ dùng y tế, giữ hóa đơn, chia chi phí.
-114. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua bô. → **Giải quyết:** Cử người mua đồ dùng chăm sóc, giữ hóa đơn, chia chi phí.
-115. **Tình huống:** Con gái có tiền, cha ốm nhưng con không mua xe lăn. → **Giải quyết:** Họp gia đình bàn mua xe lăn, chia chi phí, công khai hóa đơn.
-116. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua máy thở. → **Giải quyết:** Hỏi bác sĩ về thiết bị cần thiết, họp gia đình chia chi phí, ghi biên bản.
-117. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không mua oxy. → **Giải quyết:** Hỏi bác sĩ về nhu cầu oxy, họp gia đình chia chi phí, ghi biên bản.
-118. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua dung dịch. → **Giải quyết:** Cử người mua vật tư y tế, giữ hóa đơn, chia chi phí.
-119. **Tình huống:** Con gái có tiền, cha ốm nhưng con không mua băng gạc. → **Giải quyết:** Cử người mua vật tư y tế, giữ hóa đơn, chia chi phí.
-120. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua kim tiêm. → **Giải quyết:** Cử người mua vật tư y tế, giữ hóa đơn, chia chi phí.
-121. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không mua thuốc giảm đau. → **Giải quyết:** Cử người mua thuốc theo đơn, giữ hóa đơn, chia chi phí.
-122. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua thuốc kháng sinh. → **Giải quyết:** Cử người mua thuốc theo đơn bác sĩ, giữ hóa đơn, chia chi phí.
-123. **Tình huống:** Con gái có tiền, cha ốm nhưng con không mua men tiêu hóa. → **Giải quyết:** Cử người mua thuốc theo đơn, giữ hóa đơn, chia chi phí.
-124. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua sữa bột. → **Giải quyết:** Cử người mua dinh dưỡng, giữ hóa đơn, chia chi phí.
-125. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không mua cháo dinh dưỡng. → **Giải quyết:** Cử người mua dinh dưỡng, giữ hóa đơn, chia chi phí.
-126. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua trái cây. → **Giải quyết:** Cử người mua trái cây, giữ hóa đơn, chia chi phí.
-127. **Tình huống:** Con gái có tiền, cha ốm nhưng con không mua nước ép. → **Giải quyết:** Cử người mua đồ uống dinh dưỡng, giữ hóa đơn, chia chi phí.
-128. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua cơm hộp. → **Giải quyết:** Đặt suất ăn bệnh viện, chia chi phí, công khai hóa đơn.
-129. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không đặt suất ăn bệnh viện. → **Giải quyết:** Phân công người đặt suất ăn, chia chi phí, công khai hóa đơn.
-130. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đóng tiền ăn. → **Giải quyết:** Lập bảng chi phí ăn uống, công khai sao kê, chia theo tỷ lệ thỏa thuận.
-131. **Tình huống:** Con gái có tiền, cha ốm nhưng con không thuê người nấu. → **Giải quyết:** Chia chi phí thuê người nấu, công khai hóa đơn, bầu người giám sát.
-132. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không thuê người giặt. → **Giải quyết:** Chia chi phí thuê người giặt, công khai hóa đơn, bầu người giám sát.
-133. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không thuê người dọn. → **Giải quyết:** Chia chi phí thuê người dọn, công khai hóa đơn, bầu người giám sát.
-134. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không thuê xe ôm. → **Giải quyết:** Chia chi phí đi lại, công khai hóa đơn, bầu người giám sát.
-135. **Tình huống:** Con gái có tiền, cha ốm nhưng con không thuê taxi. → **Giải quyết:** Chia chi phí đi lại, công khai hóa đơn, bầu người giám sát.
-136. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đặt xe công nghệ. → **Giải quyết:** Chia chi phí đi lại, công khai hóa đơn, bầu người giám sát.
-137. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không mua vé máy bay. → **Giải quyết:** Người ở xa góp tiền vé, người ở gần góp công, ghi nhận công khai.
-138. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không mua vé xe khách. → **Giải quyết:** Người ở xa góp tiền vé, người ở gần góp công, ghi nhận công khai.
-# 183 CẶP TÌNH HUỐNG → CÁCH GIẢI QUYẾT (Phần 4/4: 139–183)
+93. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không lập nhóm chat.  Giải quyết: Lập nhóm chat gia đình chỉ bàn việc chăm cha mẹ, cấm đưa chuyện riêng vào.
+94. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chia sẻ lịch.  Giải quyết: Chia sẻ lịch chăm sóc qua ứng dụng chung, nhắc nhau trước mỗi ca trực.
+95. Tình huống: Con gái có tiền, cha ốm nhưng con không đưa tiền mặt.  Giải quyết: Chuyển khoản qua ngân hàng hoặc ví điện tử, ghi chú rõ mục đích.
+96. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chuyển khoản.  Giải quyết: Thống nhất kênh chuyển tiền chung, ghi chú mục đích, lưu chứng từ.
+97. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không mở sổ theo dõi.  Giải quyết: Lập sổ theo dõi chi phí và ca trực, công khai cho cả gia đình.
+98. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không ghi chép chi phí.  Giải quyết: Bầu thư ký ghi chép, công khai sao kê mỗi tháng, mời người kiểm soát độc lập.
+99. Tình huống: Con gái có tiền, cha ốm nhưng con không bàn với chồng.  Giải quyết: Mời chồng cùng họp gia đình, thống nhất quan điểm chung, tránh để người ngoài chia rẽ.
+100. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không bàn với bố.  Giải quyết: Hỏi ý kiến bố, tôn trọng quyết định của cha mẹ khi còn minh mẫn.
+101. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không hỏi ý kiến bác sĩ.  Giải quyết: Cử người đại diện trao đổi bác sĩ, ghi chép và chia sẻ trong nhóm chat.
+102. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đưa đi siêu âm.  Giải quyết: Lập lịch siêu âm, phân công người đưa đón, chia chi phí.
+103. Tình huống: Con gái có tiền, cha ốm nhưng con không đưa đi chụp chiếu.  Giải quyết: Lập lịch chụp chiếu, phân công người đưa đón, chia chi phí.
+104. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua vé tàu về.  Giải quyết: Người ở xa góp tiền vé, người ở gần góp công, ghi nhận công khai.
+105. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không xin nghỉ dài.  Giải quyết: Người không nghỉ dài góp tiền thuê người chăm, quy đổi công bằng.
+106. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không thuê xe đưa đón.  Giải quyết: Chia chi phí thuê xe, công khai hóa đơn, bầu người giám sát.
+107. Tình huống: Con gái có tiền, cha ốm nhưng con không đóng tiền điện nước.  Giải quyết: Lập bảng chi phí sinh hoạt, công khai sao kê, chia theo tỷ lệ thỏa thuận.
+108. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua quạt.  Giải quyết: Cử người mua đồ dùng, giữ hóa đơn, hoàn tiền từ quỹ chung.
+109. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không mua chăn.  Giải quyết: Cử người mua đồ dùng, giữ hóa đơn, hoàn tiền từ quỹ chung.
+110. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua gối.  Giải quyết: Cử người mua đồ dùng, giữ hóa đơn, hoàn tiền từ quỹ chung.
+111. Tình huống: Con gái có tiền, cha ốm nhưng con không mua khẩu trang.  Giải quyết: Cử người mua đồ dùng y tế, giữ hóa đơn, chia chi phí.
+112. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua nước sát khuẩn.  Giải quyết: Cử người mua đồ dùng y tế, giữ hóa đơn, chia chi phí.
+113. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không mua găng tay.  Giải quyết: Cử người mua đồ dùng y tế, giữ hóa đơn, chia chi phí.
+114. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua bô.  Giải quyết: Cử người mua đồ dùng chăm sóc, giữ hóa đơn, chia chi phí.
+115. Tình huống: Con gái có tiền, cha ốm nhưng con không mua xe lăn.  Giải quyết: Họp gia đình bàn mua xe lăn, chia chi phí, công khai hóa đơn.
+116. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua máy thở.  Giải quyết: Hỏi bác sĩ về thiết bị cần thiết, họp gia đình chia chi phí, ghi biên bản.
+117. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không mua oxy.  Giải quyết: Hỏi bác sĩ về nhu cầu oxy, họp gia đình chia chi phí, ghi biên bản.
+118. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua dung dịch.  Giải quyết: Cử người mua vật tư y tế, giữ hóa đơn, chia chi phí.
+119. Tình huống: Con gái có tiền, cha ốm nhưng con không mua băng gạc.  Giải quyết: Cử người mua vật tư y tế, giữ hóa đơn, chia chi phí.
+120. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua kim tiêm.  Giải quyết: Cử người mua vật tư y tế, giữ hóa đơn, chia chi phí.
+121. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không mua thuốc giảm đau.  Giải quyết: Cử người mua thuốc theo đơn, giữ hóa đơn, chia chi phí.
+122. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua thuốc kháng sinh.  Giải quyết: Cử người mua thuốc theo đơn bác sĩ, giữ hóa đơn, chia chi phí.
+123. Tình huống: Con gái có tiền, cha ốm nhưng con không mua men tiêu hóa.  Giải quyết: Cử người mua thuốc theo đơn, giữ hóa đơn, chia chi phí.
+124. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua sữa bột.  Giải quyết: Cử người mua dinh dưỡng, giữ hóa đơn, chia chi phí.
+125. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không mua cháo dinh dưỡng.  Giải quyết: Cử người mua dinh dưỡng, giữ hóa đơn, chia chi phí.
+126. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua trái cây.  Giải quyết: Cử người mua trái cây, giữ hóa đơn, chia chi phí.
+127. Tình huống: Con gái có tiền, cha ốm nhưng con không mua nước ép.  Giải quyết: Cử người mua đồ uống dinh dưỡng, giữ hóa đơn, chia chi phí.
+128. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua cơm hộp.  Giải quyết: Đặt suất ăn bệnh viện, chia chi phí, công khai hóa đơn.
+129. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không đặt suất ăn bệnh viện.  Giải quyết: Phân công người đặt suất ăn, chia chi phí, công khai hóa đơn.
+130. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đóng tiền ăn.  Giải quyết: Lập bảng chi phí ăn uống, công khai sao kê, chia theo tỷ lệ thỏa thuận.
+131. Tình huống: Con gái có tiền, cha ốm nhưng con không thuê người nấu.  Giải quyết: Chia chi phí thuê người nấu, công khai hóa đơn, bầu người giám sát.
+132. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không thuê người giặt.  Giải quyết: Chia chi phí thuê người giặt, công khai hóa đơn, bầu người giám sát.
+133. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không thuê người dọn.  Giải quyết: Chia chi phí thuê người dọn, công khai hóa đơn, bầu người giám sát.
+134. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không thuê xe ôm.  Giải quyết: Chia chi phí đi lại, công khai hóa đơn, bầu người giám sát.
+135. Tình huống: Con gái có tiền, cha ốm nhưng con không thuê taxi.  Giải quyết: Chia chi phí đi lại, công khai hóa đơn, bầu người giám sát.
+136. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đặt xe công nghệ.  Giải quyết: Chia chi phí đi lại, công khai hóa đơn, bầu người giám sát.
+137. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không mua vé máy bay.  Giải quyết: Người ở xa góp tiền vé, người ở gần góp công, ghi nhận công khai.
+138. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không mua vé xe khách.  Giải quyết: Người ở xa góp tiền vé, người ở gần góp công, ghi nhận công khai.
+ 183 CẶP TÌNH HUỐNG  CÁCH GIẢI QUYẾT (Phần 4/4: 139–183)
 
-139. **Tình huống:** Con gái có tiền, cha ốm nhưng con không gửi tiền qua ví điện tử. → **Giải quyết:** Thống nhất kênh chuyển tiền chung, ghi chú mục đích, lưu chứng từ.
-140. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không gửi tiền qua ngân hàng. → **Giải quyết:** Thống nhất kênh chuyển tiền chung, ghi chú mục đích, lưu chứng từ.
-141. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không lập quỹ chăm sóc. → **Giải quyết:** Họp gia đình lập quỹ chăm sóc, bầu thủ quỹ và người kiểm soát độc lập.
-142. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không đóng góp quỹ gia đình. → **Giải quyết:** Thỏa thuận mức đóng góp theo thu nhập, công khai sao kê, mời hòa giải viên giám sát.
-143. **Tình huống:** Con gái có tiền, cha ốm nhưng con không chia sẻ bảng chi phí. → **Giải quyết:** Lập bảng chi phí chung, chia sẻ qua nhóm chat, công khai sao kê mỗi tháng.
-144. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không minh bạch tài chính. → **Giải quyết:** Bầu thủ quỹ và người kiểm soát, công khai sao kê, mời tổ trưởng chứng kiến.
-145. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không chịu họp gia đình. → **Giải quyết:** Mời trưởng họ và tổ trưởng dân phố vận động, lập biên bản mời họp có chữ ký.
-146. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu hòa giải. → **Giải quyết:** Mời hòa giải viên của tòa án, kiên trì tổ chức hòa giải nhiều lần, không bỏ cuộc.
-147. **Tình huống:** Con gái có tiền, cha ốm nhưng con không chịu nhường nhịn. → **Giải quyết:** Nhắc mục tiêu chung là cha khỏe, treo ảnh cha mẹ trong phòng họp, tạm nghỉ khi căng thẳng.
-148. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu lắng nghe. → **Giải quyết:** Áp dụng nguyên tắc "nghe trước, nói sau", mỗi bên trình bày tối đa 5 phút không ngắt lời.
-149. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không chịu thương lượng. → **Giải quyết:** Mời chuyên gia tâm lý hòa giải gia đình, tìm điểm chung trước khi bàn khác biệt.
-150. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu ký thỏa thuận. → **Giải quyết:** Mời luật sư soạn thỏa thuận, giải thích quyền lợi và nghĩa vụ, mời công chứng viên chứng kiến.
-151. **Tình huống:** Con gái có tiền, cha ốm nhưng con không chịu lập biên bản. → **Giải quyết:** Mời thư ký ghi biên bản, đọc lại cho các bên nghe, ký xác nhận từng trang.
-152. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu mời trưởng họ. → **Giải quyết:** Trưởng họ chủ động đến vận động, tổ chức họp tại nhà thờ họ, ghi biên bản.
-153. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không chịu mời tổ trưởng. → **Giải quyết:** Tổ trưởng dân phố chủ động mời họp, chứng kiến và ký biên bản hòa giải.
-154. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu mời hội phụ nữ. → **Giải quyết:** Hội phụ nữ địa phương vận động, tổ chức tọa đàm về đạo hiếu, ghi biên bản.
-155. **Tình huống:** Con gái có tiền, cha ốm nhưng con không chịu mời công an khu vực. → **Giải quyết:** Công an khu vực hòa giải cơ sở, nhắc nhở pháp luật, lập biên bản cam kết.
-156. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu hòa giải cơ sở. → **Giải quyết:** Kiên trì mời hòa giải nhiều lần, kết hợp gia đình và chính quyền, không bỏ cuộc.
-157. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không chịu tư vấn luật. → **Giải quyết:** Mời luật sư đến tận nhà tư vấn, giải thích hậu quả pháp lý, ghi biên bản.
-158. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu tư vấn tâm lý. → **Giải quyết:** Mời chuyên gia tâm lý trò chuyện riêng, tôn trọng cảm xúc, không phán xét.
-159. **Tình huống:** Con gái có tiền, cha ốm nhưng con không chịu gặp mặt. → **Giải quyết:** Gửi thư tay chân thành, nhờ người thân thuyết phục, kiên trì không bỏ cuộc.
-160. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu nói chuyện. → **Giải quyết:** Nhắn tin ngắn gọn, lịch sự, hỏi thăm sức khỏe cha mẹ, không nhắc chuyện cũ.
-161. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không chịu nhắn tin. → **Giải quyết:** Nhờ người trung gian chuyển lời, gửi tin nhắn qua người thân, kiên trì chờ đợi.
-162. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu gọi điện. → **Giải quyết:** Nhờ người trung gian gọi hộ, gửi lời hỏi thăm qua người thân, không gây áp lực.
-163. **Tình huống:** Con gái có tiền, cha ốm nhưng con không chịu về nhà. → **Giải quyết:** Người ở xa góp tiền, người ở gần góp công, ghi nhận công khai, không trả thù.
-164. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu đến viện. → **Giải quyết:** Mời hòa giải viên, thống nhất lịch thăm tối thiểu, ghi biên bản cam kết.
-165. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không chịu đóng tiền. → **Giải quyết:** Mời luật sư tư vấn nghĩa vụ cấp dưỡng, ưu tiên hòa giải, chỉ kiện khi thất bại.
-166. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu chăm nom. → **Giải quyết:** Người không chăm được góp tiền thuê điều dưỡng, quy đổi công bằng, ghi biên bản.
-167. **Tình huống:** Con gái có tiền, cha ốm nhưng con không chịu trách nhiệm. → **Giải quyết:** Mời công an khu vực hòa giải, nhắc nghĩa vụ pháp lý, lập biên bản cam kết.
-168. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu chia sẻ. → **Giải quyết:** Họp gia đình có trung gian, lập bảng đóng góp công bằng, công khai sao kê.
-169. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không chịu hợp tác. → **Giải quyết:** Mời chuyên gia tâm lý, kiên trì đối thoại, tìm điểm chung nhỏ nhất để bắt đầu.
-170. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu thỏa hiệp. → **Giải quyết:** Mời hòa giải viên, đề xuất phương án trung dung, bỏ phiếu khi cần thiết.
-171. **Tình huống:** Con gái có tiền, cha ốm nhưng con không chịu nhượng bộ. → **Giải quyết:** Nhắc mục tiêu chung, treo ảnh cha mẹ, tạm nghỉ khi căng thẳng, quay lại sau.
-172. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu xin lỗi. → **Giải quyết:** Người trung gian gợi ý lời xin lỗi, tạo không gian riêng để hòa giải, không ép trước đám đông.
-173. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không chịu tha thứ. → **Giải quyết:** Mời chuyên gia tâm lý, tổ chức buổi trò chuyện riêng, tôn trọng thời gian cần thiết để chữa lành.
-174. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu làm lành. → **Giải quyết:** Kiên trì gửi lời hỏi thăm, không nhắc chuyện cũ, chờ thời điểm thích hợp.
-175. **Tình huống:** Con gái có tiền, cha ốm nhưng con không chịu gặp hòa giải viên. → **Giải quyết:** Hòa giải viên đến tận nhà, kiên trì vận động, kết hợp người thân uy tín.
-176. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu ký biên bản hòa giải. → **Giải quyết:** Giải thích lợi ích của biên bản, mời công chứng viên chứng kiến, không ép buộc.
-177. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không chịu tuân thủ thỏa thuận. → **Giải quyết:** Nhắc nhở nhẹ nhàng lần đầu, mời trung gian lần hai, kiện dân sự khi thất bại.
-178. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu thực hiện cam kết. → **Giải quyết:** Lập biên bản vi phạm, mời hòa giải viên, kiện dân sự khi cần thiết.
-179. **Tình huống:** Con gái có tiền, cha ốm nhưng con không chịu chia sẻ lịch trực. → **Giải quyết:** Lập lịch trực chung, phân công rõ ràng, ghi biên bản có chữ ký các bên.
-180. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu đóng quỹ chung. → **Giải quyết:** Thỏa thuận mức đóng góp theo thu nhập, công khai sao kê, mời hòa giải viên giám sát.
-181. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không chịu minh bạch thu chi. → **Giải quyết:** Bầu thủ quỹ và người kiểm soát độc lập, công khai sao kê, mời tổ trưởng chứng kiến.
-182. **Tình huống:** Con gái có tiền riêng, mẹ ốm nhưng con không chịu lập biên bản thỏa thuận. → **Giải quyết:** Mời luật sư soạn thảo, giải thích lợi ích, mời công chứng viên chứng kiến.
-183. **Tình huống:** Con gái có tiền, cha mẹ ốm nhưng con không chịu mời chính quyền địa phương chứng kiến. → **Giải quyết:** Chính quyền địa phương chủ động vào cuộc, tổ chức hòa giải, lập biên bản cam kết không bạo lực, không trả thù, cùng chăm sóc cha mẹ.
+139. Tình huống: Con gái có tiền, cha ốm nhưng con không gửi tiền qua ví điện tử.  Giải quyết: Thống nhất kênh chuyển tiền chung, ghi chú mục đích, lưu chứng từ.
+140. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không gửi tiền qua ngân hàng.  Giải quyết: Thống nhất kênh chuyển tiền chung, ghi chú mục đích, lưu chứng từ.
+141. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không lập quỹ chăm sóc.  Giải quyết: Họp gia đình lập quỹ chăm sóc, bầu thủ quỹ và người kiểm soát độc lập.
+142. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không đóng góp quỹ gia đình.  Giải quyết: Thỏa thuận mức đóng góp theo thu nhập, công khai sao kê, mời hòa giải viên giám sát.
+143. Tình huống: Con gái có tiền, cha ốm nhưng con không chia sẻ bảng chi phí.  Giải quyết: Lập bảng chi phí chung, chia sẻ qua nhóm chat, công khai sao kê mỗi tháng.
+144. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không minh bạch tài chính.  Giải quyết: Bầu thủ quỹ và người kiểm soát, công khai sao kê, mời tổ trưởng chứng kiến.
+145. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không chịu họp gia đình.  Giải quyết: Mời trưởng họ và tổ trưởng dân phố vận động, lập biên bản mời họp có chữ ký.
+146. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu hòa giải.  Giải quyết: Mời hòa giải viên của tòa án, kiên trì tổ chức hòa giải nhiều lần, không bỏ cuộc.
+147. Tình huống: Con gái có tiền, cha ốm nhưng con không chịu nhường nhịn.  Giải quyết: Nhắc mục tiêu chung là cha khỏe, treo ảnh cha mẹ trong phòng họp, tạm nghỉ khi căng thẳng.
+148. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu lắng nghe.  Giải quyết: Áp dụng nguyên tắc nghe trước, nói sau, mỗi bên trình bày tối đa 5 phút không ngắt lời.
+149. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không chịu thương lượng.  Giải quyết: Mời chuyên gia tâm lý hòa giải gia đình, tìm điểm chung trước khi bàn khác biệt.
+150. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu ký thỏa thuận.  Giải quyết: Mời luật sư soạn thỏa thuận, giải thích quyền lợi và nghĩa vụ, mời công chứng viên chứng kiến.
+151. Tình huống: Con gái có tiền, cha ốm nhưng con không chịu lập biên bản.  Giải quyết: Mời thư ký ghi biên bản, đọc lại cho các bên nghe, ký xác nhận từng trang.
+152. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu mời trưởng họ.  Giải quyết: Trưởng họ chủ động đến vận động, tổ chức họp tại nhà thờ họ, ghi biên bản.
+153. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không chịu mời tổ trưởng.  Giải quyết: Tổ trưởng dân phố chủ động mời họp, chứng kiến và ký biên bản hòa giải.
+154. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu mời hội phụ nữ.  Giải quyết: Hội phụ nữ địa phương vận động, tổ chức tọa đàm về đạo hiếu, ghi biên bản.
+155. Tình huống: Con gái có tiền, cha ốm nhưng con không chịu mời công an khu vực.  Giải quyết: Công an khu vực hòa giải cơ sở, nhắc nhở pháp luật, lập biên bản cam kết.
+156. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu hòa giải cơ sở.  Giải quyết: Kiên trì mời hòa giải nhiều lần, kết hợp gia đình và chính quyền, không bỏ cuộc.
+157. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không chịu tư vấn luật.  Giải quyết: Mời luật sư đến tận nhà tư vấn, giải thích hậu quả pháp lý, ghi biên bản.
+158. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu tư vấn tâm lý.  Giải quyết: Mời chuyên gia tâm lý trò chuyện riêng, tôn trọng cảm xúc, không phán xét.
+159. Tình huống: Con gái có tiền, cha ốm nhưng con không chịu gặp mặt.  Giải quyết: Gửi thư tay chân thành, nhờ người thân thuyết phục, kiên trì không bỏ cuộc.
+160. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu nói chuyện.  Giải quyết: Nhắn tin ngắn gọn, lịch sự, hỏi thăm sức khỏe cha mẹ, không nhắc chuyện cũ.
+161. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không chịu nhắn tin.  Giải quyết: Nhờ người trung gian chuyển lời, gửi tin nhắn qua người thân, kiên trì chờ đợi.
+162. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu gọi điện.  Giải quyết: Nhờ người trung gian gọi hộ, gửi lời hỏi thăm qua người thân, không gây áp lực.
+163. Tình huống: Con gái có tiền, cha ốm nhưng con không chịu về nhà.  Giải quyết: Người ở xa góp tiền, người ở gần góp công, ghi nhận công khai, không trả thù.
+164. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu đến viện.  Giải quyết: Mời hòa giải viên, thống nhất lịch thăm tối thiểu, ghi biên bản cam kết.
+165. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không chịu đóng tiền.  Giải quyết: Mời luật sư tư vấn nghĩa vụ cấp dưỡng, ưu tiên hòa giải, chỉ kiện khi thất bại.
+166. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu chăm nom.  Giải quyết: Người không chăm được góp tiền thuê điều dưỡng, quy đổi công bằng, ghi biên bản.
+167. Tình huống: Con gái có tiền, cha ốm nhưng con không chịu trách nhiệm.  Giải quyết: Mời công an khu vực hòa giải, nhắc nghĩa vụ pháp lý, lập biên bản cam kết.
+168. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu chia sẻ.  Giải quyết: Họp gia đình có trung gian, lập bảng đóng góp công bằng, công khai sao kê.
+169. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không chịu hợp tác.  Giải quyết: Mời chuyên gia tâm lý, kiên trì đối thoại, tìm điểm chung nhỏ nhất để bắt đầu.
+170. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu thỏa hiệp.  Giải quyết: Mời hòa giải viên, đề xuất phương án trung dung, bỏ phiếu khi cần thiết.
+171. Tình huống: Con gái có tiền, cha ốm nhưng con không chịu nhượng bộ.  Giải quyết: Nhắc mục tiêu chung, treo ảnh cha mẹ, tạm nghỉ khi căng thẳng, quay lại sau.
+172. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu xin lỗi.  Giải quyết: Người trung gian gợi ý lời xin lỗi, tạo không gian riêng để hòa giải, không ép trước đám đông.
+173. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không chịu tha thứ.  Giải quyết: Mời chuyên gia tâm lý, tổ chức buổi trò chuyện riêng, tôn trọng thời gian cần thiết để chữa lành.
+174. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu làm lành.  Giải quyết: Kiên trì gửi lời hỏi thăm, không nhắc chuyện cũ, chờ thời điểm thích hợp.
+175. Tình huống: Con gái có tiền, cha ốm nhưng con không chịu gặp hòa giải viên.  Giải quyết: Hòa giải viên đến tận nhà, kiên trì vận động, kết hợp người thân uy tín.
+176. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu ký biên bản hòa giải.  Giải quyết: Giải thích lợi ích của biên bản, mời công chứng viên chứng kiến, không ép buộc.
+177. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không chịu tuân thủ thỏa thuận.  Giải quyết: Nhắc nhở nhẹ nhàng lần đầu, mời trung gian lần hai, kiện dân sự khi thất bại.
+178. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu thực hiện cam kết.  Giải quyết: Lập biên bản vi phạm, mời hòa giải viên, kiện dân sự khi cần thiết.
+179. Tình huống: Con gái có tiền, cha ốm nhưng con không chịu chia sẻ lịch trực.  Giải quyết: Lập lịch trực chung, phân công rõ ràng, ghi biên bản có chữ ký các bên.
+180. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu đóng quỹ chung.  Giải quyết: Thỏa thuận mức đóng góp theo thu nhập, công khai sao kê, mời hòa giải viên giám sát.
+181. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không chịu minh bạch thu chi.  Giải quyết: Bầu thủ quỹ và người kiểm soát độc lập, công khai sao kê, mời tổ trưởng chứng kiến.
+182. Tình huống: Con gái có tiền riêng, mẹ ốm nhưng con không chịu lập biên bản thỏa thuận.  Giải quyết: Mời luật sư soạn thảo, giải thích lợi ích, mời công chứng viên chứng kiến.
+183. Tình huống: Con gái có tiền, cha mẹ ốm nhưng con không chịu mời chính quyền địa phương chứng kiến.  Giải quyết: Chính quyền địa phương chủ động vào cuộc, tổ chức hòa giải, lập biên bản cam kết không bạo lực, không trả thù, cùng chăm sóc cha mẹ.
